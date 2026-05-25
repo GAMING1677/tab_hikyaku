@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Open in profile</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="popup">
+    <main>
+      <h1>Open in profile</h1>
+      <p id="currentUrl" class="url">Loading current tab...</p>
+
+      <label for="profileSelect">Profile</label>
+      <select id="profileSelect"></select>
+
+      <label class="checkbox">
+        <input id="closeOriginal" type="checkbox" checked>
+        <span>Close original tab after opening</span>
+      </label>
+
+      <button id="openButton" type="button">Open in selected profile</button>
+      <button id="optionsButton" class="secondary" type="button">Manage profiles</button>
+
+      <p id="status" class="status" role="status"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

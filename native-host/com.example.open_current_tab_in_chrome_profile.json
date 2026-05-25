@@ -1,0 +1,7 @@
+{
+  "name": "com.example.open_current_tab_in_chrome_profile",
+  "description": "Open the current Chrome tab URL in another Chrome profile.",
+  "path": "__HOST_EXE_PATH__",
+  "type": "stdio",
+  "allowed_origins": ["chrome-extension://__EXTENSION_ID__/"]
+}

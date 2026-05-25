@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Profile settings</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="options">
+    <main>
+      <h1>Profile settings</h1>
+
+      <section id="profiles"></section>
+
+      <button id="importButton" class="secondary" type="button">Import Chrome profiles</button>
+
+      <form id="profileForm">
+        <label for="profileName">Display name</label>
+        <input id="profileName" autocomplete="off" placeholder="Work">
+
+        <label for="profileDirectory">Profile directory</label>
+        <input id="profileDirectory" autocomplete="off" placeholder="Profile 2">
+
+        <button type="submit">Add profile</button>
+      </form>
+
+      <p id="status" class="status" role="status"></p>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>
